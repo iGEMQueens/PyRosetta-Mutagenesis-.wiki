@@ -21,8 +21,8 @@ Use the command `pose = pose_from_pdb("protein.pdb")` in order to load the pose 
 some useful command are : 
 `pose.sequence()` to get the protein sequence of the protein structure. 
 `pose.residue(100).name()` this command gets you the three letter code of the 100th residue 
-`pose.residue(5).xyz("N")` this will give you the Cartesian coordinates of the nitrogen atom in the 5th residue 
-it is important to note that many pdb files have multiple proteins and they are numbered in a continuous order
+`pose.residue(5).xyz("N")` this will give you the Cartesian coordinates of the nitrogen atom in the 5th residue. 
+It is important to note that many pdb files have multiple proteins and they are numbered in a continuous order
 
 ### Energy Scoring
 One of the unique features of PyRosetta is that it can be used to score the energy of a protein structure. This is done by considering the interactions such as hydrogen bonds, van der Waals forces, electrostatic interactions ect of each atom pair wise. There are a variety of different energy funtions for low and high resolution folding but when mutating residues there is not a large benefit in computational time to use centroid scoring over full atom. 
